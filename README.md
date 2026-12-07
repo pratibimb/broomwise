@@ -14,17 +14,9 @@ no accounts, no API keys.
 Needs macOS 14 or later (Apple silicon or Intel).
 
 1. Download `Broomwise.zip` from the [latest release](https://github.com/pratibimb/broomwise/releases/latest) and unzip it.
-2. Drag `Broomwise.app` into your Applications folder and open it. macOS will refuse the first time.
-3. Open System Settings → Privacy & Security, scroll to Security and click **Open Anyway**.
+2. Drag `Broomwise.app` into your Applications folder and open it.
 
-**Why the warning?** Releases are not notarized by Apple, so Apple has not checked them. They are built by
-[GitHub Actions](.github/workflows/release.yml) from this source. To verify a download came from that workflow:
-
-```sh
-gh attestation verify Broomwise.zip --repo pratibimb/broomwise
-```
-
-If you would rather not run an unnotarized app, build it yourself.
+Releases from v1.0.1 are signed by HumanAI Technologies PTE. LTD. and notarized by Apple.
 
 ### Build from source
 
@@ -42,7 +34,7 @@ This installs to `~/Applications`. No certificate is needed. To sign with your o
 ### Full Disk Access
 
 For full results, add the app under System Settings → Privacy & Security → Full Disk Access.
-With ad-hoc signing you must re-add it after each update.
+If you build it yourself with ad-hoc signing, you must re-add it after each rebuild.
 
 ## Safety
 
