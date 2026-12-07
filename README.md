@@ -6,7 +6,7 @@ no accounts, no API keys.
 > [!WARNING]
 > **Use at your own risk.** Broomwise deletes files, some of them permanently. It is free, open-source software
 > provided "as is", without warranty of any kind. **We take no responsibility for any data loss or damage.**
-> Back up your Mac before using it, and check every list before you confirm. See the [MIT License](LICENSE).
+> See the [MIT License](LICENSE).
 
 ## Features
 
