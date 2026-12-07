@@ -8,6 +8,20 @@ no accounts, no API keys.
 > provided "as is", without warranty of any kind. **We take no responsibility for any data loss or damage.**
 > See the [MIT License](LICENSE).
 
+## Screenshots
+
+**Overview**
+
+![Broomwise Overview screen](docs/screenshots/overview.png)
+
+**Cleanup**
+
+![Broomwise Cleanup screen](docs/screenshots/cleanup.png)
+
+**Large Files**
+
+![Broomwise Large Files screen](docs/screenshots/large-files.png)
+
 ## Features
 
 - **Cleanup:** caches, logs, Xcode and developer caches, Trash, old installers, iOS backups
