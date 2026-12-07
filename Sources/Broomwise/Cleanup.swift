@@ -158,7 +158,7 @@ struct CleanupView: View {
         .confirmationDialog("Clean \(Fmt.bytes(model.selectedSize))?", isPresented: $confirm, titleVisibility: .visible) {
             Button("Clean", role: .destructive) { Task { await model.clean() } }
         } message: {
-            Text("Cache/log/dev categories are deleted permanently (they regenerate). Installers and backups go to the Trash. All actions are logged.")
+            Text("Cache/log/dev categories are deleted permanently (they regenerate). Installers and backups go to the Trash. All actions are logged. Use at your own risk: no responsibility is taken for data loss.")
         }
     }
 }

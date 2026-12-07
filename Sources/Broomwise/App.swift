@@ -78,6 +78,11 @@ struct OverviewView: View {
                         }
                     }
                 }
+                GroupBox {
+                    Label("Use at your own risk. Broomwise is free, open-source software with no warranty. We take no responsibility for any data loss. Back up your Mac and check every list before you confirm.",
+                          systemImage: "exclamationmark.triangle.fill")
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                }
                 HStack(alignment: .top, spacing: 16) {
                     card("Disk", icon: "internaldrive") {
                         let used = disk.total - disk.available

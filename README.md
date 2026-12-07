@@ -3,6 +3,11 @@
 A small, open-source cleaner for macOS 14+, written in SwiftUI. No background processes, no network code,
 no accounts, no API keys.
 
+> [!WARNING]
+> **Use at your own risk.** Broomwise deletes files, some of them permanently. It is free, open-source software
+> provided "as is", without warranty of any kind. **We take no responsibility for any data loss or damage.**
+> Back up your Mac before using it, and check every list before you confirm. See the [MIT License](LICENSE).
+
 ## Features
 
 - **Cleanup:** caches, logs, Xcode and developer caches, Trash, old installers, iOS backups
@@ -45,8 +50,6 @@ If you build it yourself with ad-hoc signing, you must re-add it after each rebu
 - Every deletion is logged to `~/Library/Application Support/Broomwise/deletions.log`.
 - Listing macOS background items asks for an administrator password, and only when you press the button.
 - The app never runs `sudo`. For root-owned items it gives you a command to read and run yourself.
-
-Provided as is, without warranty. Keep a backup.
 
 ## Development
 
